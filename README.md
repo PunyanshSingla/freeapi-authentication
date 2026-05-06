@@ -1,75 +1,56 @@
-# React + TypeScript + Vite
+# AuthPro – High-Aesthetic Minimalist Authentication
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AuthPro is a premium, high-contrast authentication system designed with a focus on extreme minimalism and visual excellence. Built with React and integrated with real-world APIs, it delivers a sophisticated user experience that prioritizes clarity and high-end design.
 
-Currently, two official plugins are available:
+![Design Preview](https://img.shields.io/badge/Design-High--Aesthetic-FF3B30)
+![Minimalism](https://img.shields.io/badge/Style-Minimalist-black)
+![API](https://img.shields.io/badge/API-FreeAPI.app-green)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Key Features
 
-## React Compiler
+- **High-Contrast Aesthetic**: A bold dark theme using `#0A0A0A` and Crimson accents (`#FF3B30`), strictly avoiding blue and violet tones.
+- **Scroll-Free UI**: Meticulously designed layouts that fit perfectly within the viewport, ensuring zero vertical scrolling on standard screens.
+- **Real-World API Integration**: Fully functional authentication flow powered by [FreeAPI.app](https://freeapi.app/).
+- **Tactile Form Experience**: Refined input fields with embedded icons, subtle inner shadows, and sharp focus states.
+- **Responsive & Lightweight**: Built with standard CSS for maximum performance and zero dependency bloat.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## 🚀 Tech Stack
 
-Note: This will impact Vite dev & build performances.
+- **Framework**: [React 19](https://react.dev/)
+- **Routing**: [React Router 7](https://reactrouter.com/)
+- **HTTP Client**: [Axios](https://axios-http.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Styling**: Vanilla CSS (CSS Variables)
 
-## Expanding the ESLint configuration
+## 🛠️ API Endpoints Integrated
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+The application communicates with the following FreeAPI services:
+- `POST /users/register`: Account creation with ADMIN role.
+- `POST /users/login`: Secure session initiation via username/password.
+- `GET /users/current-user`: Real-time session validation and user data fetching.
+- `POST /users/logout`: Graceful session termination.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📦 Getting Started
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Prerequisites
+- Node.js (Latest)
+- pnpm
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Installation
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   pnpm install
+   ```
+3. Run the development server:
+   ```bash
+   pnpm run dev
+   ```
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🎨 Design Philosophy
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+AuthPro follows a "Content-First" design philosophy. By removing unnecessary animations and decorative elements, the focus remains entirely on the user's action. The high-contrast color palette ensures maximum legibility and a professional, premium feel that stands out from typical SaaS interfaces.
+
+---
+Built with ❤️ for High-End User Experiences.
